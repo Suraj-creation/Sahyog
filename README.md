@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="Sahyog project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Workplace-services kiosk with a voice entry point and option cards" width="220">
 </p>
 
 <h1 align="center">Sahyog</h1>
